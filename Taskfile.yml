@@ -1,0 +1,10 @@
+version: '3'
+
+tasks:
+  test:
+    desc: Run all tests
+    cmd: go test ./...
+
+  tidy:
+    desc: Tidy go.mod
+    cmd: go mod tidy
